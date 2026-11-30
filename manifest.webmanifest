@@ -1,0 +1,10 @@
+{
+  "name": "تعبیر خواب",
+  "short_name": "تعبیر خواب",
+  "lang": "ur",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f7f4",
+  "theme_color": "#145c48"
+}
